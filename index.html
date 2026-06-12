@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 补全题目要求的meta标签 -->
+    <meta name="description" content="校园文创馆 - 展示和售卖校园周边文创产品">
+    <meta name="keywords" content="校园文创, 纪念品, 周边产品, 学生文创">
+    <meta name="author" content="你的名字/学号">
+    <title>校园文创馆 - 首页</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 页头 -->
+<header>
+    <div class="header-content">
+        <div class="logo">
+            <img src="images/logo.png" alt="校园文创馆">
+            <!-- 给logo加上h1，解决无h1标题的警告 -->
+            <h1 class="logo-title">校园文创馆</h1>
+        </div>
+        <div class="search-box">
+            <input type="text" placeholder="搜索文创产品...">
+            <button>🔍 搜索</button>
+        </div>
+        <div class="top-nav">
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于我们</a></li>
+                <li><a href="#">新品专区</a></li>
+                <li><a href="#">联系我们</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+    <!-- 侧边导航 -->
+    <aside>
+        <div class="side-nav">
+            <h2>商品分类</h2>
+            <ul>
+                <li><a href="#">📒 文创文具</a></li>
+                <li><a href="#">🎒 校园包袋</a></li>
+                <li><a href="#">👕 校园服饰</a></li>
+                <li><a href="#">🏅 纪念礼品</a></li>
+                <li><a href="#">🖼️ 摆件挂画</a></li>
+                <li><a href="#">🔑 挂件配饰</a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main>
+        <!-- 焦点图轮播 -->
+        <section class="carousel-container">
+            <!-- 给轮播板块加上h2标题，解决section无标题警告 -->
+            <h2 class="carousel-title">校园文创精选</h2>
+            <div class="carousel-slides">
+                <div class="slide active">
+                    <img src="images/xiaoyuanwenchuang.png" alt="校园文创">
+                </div>
+                <div class="slide">
+                    <img src="images/jingpinwenju.png" alt="精品文具">
+                </div>
+                <div class="slide">
+                    <img src="images/xiaoyuanjinianhaowu.png" alt="校园纪念好物">
+                </div>
+            </div>
+            <button class="carousel-btn prev">❮</button>
+            <button class="carousel-btn next">❯</button>
+            <div class="dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+            </div>
+        </section>
+
+        <!-- 精品推荐板块 -->
+        <section class="products">
+            <h2 class="section-title">精品推荐</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="images/bijiben.png" alt="校园笔记本">
+                    <h3>校园定制笔记本</h3>
+                    <p class="price">¥25</p>
+                    <button class="btn-buy">立即购买</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/gangbi.png" alt="文创钢笔">
+                    <h3>复古文创钢笔</h3>
+                    <p class="price">¥69</p>
+                    <button class="btn-buy">立即购买</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/shubao.png" alt="双肩背包">
+                    <h3>简约校园双肩包</h3>
+                    <p class="price">¥129</p>
+                    <button class="btn-buy">立即购买</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/guajian.png" alt="校园钥匙扣">
+                    <h3>校徽立体钥匙扣</h3>
+                    <p class="price">¥19</p>
+                    <button class="btn-buy">立即购买</button>
+                </div>
+                <div class="product-card">
+                    <img src="images/shuqian.png" alt="手绘书签">
+                    <h3>古风手绘书签</h3>
+                    <p class="price">¥12</p>
+                    <button class="btn-buy">立即购买</button>
+              </div>
+              <div class="product-card">
+                    <img src="images/shuibei.png" alt="纪念水杯">
+                    <h3>校园保温水杯</h3>
+                    <p class="price">¥59</p>
+                    <button class="btn-buy">立即购买</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 滑动TAB板块 -->
+        <section class="tab-container">
+            <!-- 给TAB板块加上h2标题，解决section无标题警告 -->
+            <h2 class="tab-title">好物推荐</h2>
+            <div class="tab-header">
+                <button class="tab-btn active">🔥 热门好物</button>
+                <button class="tab-btn">✨ 新品上架</button>
+                <button class="tab-btn">⏰ 限时特惠</button>
+            </div>
+            <div class="tab-content active">
+                <ul class="tab-list">
+                    <li><span>校园定制笔记本</span><span class="tag">热销 6000+</span></li>
+                    <li><span>复古文创钢笔</span><span class="tag">热销 3800+</span></li>
+                    <li><span>校徽立体钥匙扣</span><span class="tag">热销 9000+</span></li>
+                    <li><span>古风手绘书签</span><span class="tag">热销 4500+</span></li>
+                </ul>
+            </div>
+            <div class="tab-content">
+                <ul class="tab-list">
+                    <li><span>校园帆布手提袋</span><span class="tag">新品</span></li>
+                    <li><span>校园主题明信片</span><span class="tag">新品</span></li>
+                    <li><span>金属校徽徽章</span><span class="tag">新品</span></li>
+                    <li><span>桌面创意摆件</span><span class="tag">新品</span></li>
+                </ul>
+            </div>
+            <div class="tab-content">
+                <ul class="tab-list">
+                    <li><span>组合文具套装</span><span class="tag">第二件半价</span></li>
+                    <li><span>简约便利贴</span><span class="tag">满30减10</span></li>
+                    <li><span>卡通中性笔</span><span class="tag">限时5折</span></li>
+                    <li><span>定制帆布袋</span><span class="tag">特惠29元</span></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+</div>
+
+<!-- 页脚 -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <!-- 把h4改成h3，解决层级跳跃问题 -->
+            <h3>关于我们</h3>
+            <ul>
+                <li><a href="about.html">店铺简介</a></li>
+                <li><a href="#">招贤纳士</a></li>
+                <li><a href="#">合作咨询</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>客户服务</h3>
+            <ul>
+                <li><a href="#">购物指南</a></li>
+                <li><a href="#">售后退换</a></li>
+                <li><a href="#">常见问题</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>关注我们</h3>
+            <img src="images/qrcode.png" alt="公众号二维码">
+        </div>
+        <div class="footer-section">
+            <h3>联系方式</h3>
+            <p>服务热线：400-123-7890</p>
+            <p>邮箱：wenchuang@school.com</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© 2025 校园文创馆 版权所有 | 校园文创专属平台</p>
+    </div>
+</footer>
+
+<!-- 在线咨询浮动窗 -->
+<div class="float-consult">
+    <div class="consult-btn">
+        <span>💬</span>
+    </div>
+    <div class="consult-window">
+        <div class="consult-header">
+            <span>在线咨询</span>
+            <span class="close">✕</span>
+        </div>
+        <div class="consult-body">
+            <p>👋 同学你好！欢迎咨询~</p>
+            <p>📞 服务热线：<span class="phone">400-123-7890</span></p>
+            <p>💬 服务时间：8:00-22:00</p>
+            <p>📧 邮箱：wenchuang@school.com</p>
+        </div>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
